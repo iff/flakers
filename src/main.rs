@@ -37,7 +37,7 @@ fn main() -> ExitCode {
             .map(char::from)
             .collect::<String>();
 
-        println!("{}<<{}", output_key, &delimiter);
+        println!("{}<<{}", output_key, delimiter);
         Some(GitHubOutputArmor { delimiter })
     } else {
         None
